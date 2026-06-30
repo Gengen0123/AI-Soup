@@ -2,6 +2,7 @@ class SoupQuestion < ApplicationRecord
   belongs_to :user
 
   has_many :questions, dependent: :destroy
+  has_many :soup_question_attempts, dependent: :destroy
   has_many :soup_question_ratings, dependent: :destroy
 
   validates :title, presence: true
